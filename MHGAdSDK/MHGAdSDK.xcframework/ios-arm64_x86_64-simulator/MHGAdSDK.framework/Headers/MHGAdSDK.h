@@ -10,6 +10,7 @@
 #import <MHGAdSDK/MHGAdManager.h>
 #import <MHGAdSDK/MHGAdConfiguration.h>
 #import <MHGAdSDK/MHAdExtraInfo.h>
+#import <MHGAdSDK/MHGAdLogUtil.h>
 
 /// MHGRewardedVideoAd
 #import <MHGAdSDK/MHGRewardedVideoAd.h>
@@ -21,8 +22,8 @@
 #import <MHGAdSDK/MHGNativeAdCouponModel.h>
 #import <MHGAdSDK/MHGNativeAdView.h>
 
-/// MHGSplashAd
-#import <MHGAdSDK/MHGSplashAd.h>
+/// MHGAppOpenAd
+#import <MHGAdSDK/MHGAppOpenAd.h>
 
 /// MHGInterstitialAd
 #import <MHGAdSDK/MHGInterstitialAd.h>

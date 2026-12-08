@@ -16,6 +16,8 @@ NS_ASSUME_NONNULL_BEGIN
 /// placement id
 @property (nonatomic, copy) NSString * placementID;
 
+@property (nonatomic, assign) NSInteger nativeAdCount;
+
 /// video ad auto play in mobile network
 @property(nonatomic, assign) BOOL isVideoAutoPlayWithMobileNetwork;
 

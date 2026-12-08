@@ -12,6 +12,10 @@
 		<data>
 		J9QPWdo90PclwuumePtRj5+6yLE=
 		</data>
+		<key>Headers/MHGAdLogUtil.h</key>
+		<data>
+		PXbs6YL1+vSgz7eXZrvC7MpEw0g=
+		</data>
 		<key>Headers/MHGAdManager.h</key>
 		<data>
 		48JZ4fHy74wyo+ICmKKs5zBzNPI=
@@ -26,11 +30,15 @@
 		</data>
 		<key>Headers/MHGAdSDK.h</key>
 		<data>
-		Zs10kz40DI5+TZFjUoZfytrXXIc=
+		KUp/wIhIRTANfITubs4hB2p/+o4=
+		</data>
+		<key>Headers/MHGAppOpenAd.h</key>
+		<data>
+		flS0dfQFp3jfzBpbAneBCchJAEI=
 		</data>
 		<key>Headers/MHGInterstitialAd.h</key>
 		<data>
-		WwmJJcWWkaeijC19xPyiTgH8R5g=
+		ndPuNMQJVzIryhMhmxMcQhf7Odg=
 		</data>
 		<key>Headers/MHGNativeAd.h</key>
 		<data>
@@ -38,7 +46,7 @@
 		</data>
 		<key>Headers/MHGNativeAdConfiguration.h</key>
 		<data>
-		mLB4pg7n7hn5uzktyBtZOFMoykE=
+		Au+HJ62cuJSx1y6J0KTDSM1bKQY=
 		</data>
 		<key>Headers/MHGNativeAdCouponModel.h</key>
 		<data>
@@ -46,11 +54,11 @@
 		</data>
 		<key>Headers/MHGNativeAdModel.h</key>
 		<data>
-		UdSJAPVpUDPs1GNBlNC28kvEIrc=
+		Q7YhnXWERsuv2FGnmdf2aUIwgTI=
 		</data>
 		<key>Headers/MHGNativeAdView.h</key>
 		<data>
-		TttViSzTI182FLnuapbuqjT6tcc=
+		eSXP5w66H3q/XN2xtE40A4YKlfo=
 		</data>
 		<key>Headers/MHGNativePrepareInfo.h</key>
 		<data>
@@ -58,11 +66,15 @@
 		</data>
 		<key>Headers/MHGRewardedVideoAd.h</key>
 		<data>
-		/bUotI0cZo5tAelW0dM6kuxPQlQ=
+		J5rYyRju74GL2BPrGxDLrYv26CU=
 		</data>
-		<key>Headers/MHGSplashAd.h</key>
+		<key>Headers/MHMacro.h</key>
 		<data>
-		oVQ56Bch2GUbpg++y9q1lDxH8Bc=
+		WLYhBVs8h59yvMoLDLIiR8LHobM=
+		</data>
+		<key>Headers/MHTypes.h</key>
+		<data>
+		punjkP/P4WSZi8WDP1AJ4gBz75o=
 		</data>
 		<key>Info.plist</key>
 		<data>
@@ -342,7 +354,7 @@
 		</data>
 		<key>Modules/MHGAdSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		6fo4QT2pBo+/z0ulV3i65vkE73U=
+		EnWli/M/bTv5S6tagGt4G66s3x8=
 		</data>
 		<key>Modules/MHGAdSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -362,7 +374,7 @@
 		</data>
 		<key>Modules/MHGAdSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		/HBZcDO+o0cPeB4bBfK2UEea+ZA=
+		GxYA39y6LlqK2w3DS9x+Z7X0AVY=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -387,6 +399,13 @@
 			<key>hash2</key>
 			<data>
 			iOxTkmCZN1lpWpwNKSeOPEDtBy9oauxO2dqRk8yfyNk=
+			</data>
+		</dict>
+		<key>Headers/MHGAdLogUtil.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			85O/WtnPeRPwHlbjJLEw2W7KqSErQGufMy48XZK+9KI=
 			</data>
 		</dict>
 		<key>Headers/MHGAdManager.h</key>
@@ -414,14 +433,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Lwrx/UmgZNJGjsSxzZVSOmvOmp3ObWuO5MjvtxbeBKo=
+			ljpvaVoPa3EqFDLkB4folEVMpxkZXN9VJstRy4M8Cao=
+			</data>
+		</dict>
+		<key>Headers/MHGAppOpenAd.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			2QR2ZJMBmX43Jksr8d4m0FyfP7wQ8h30qyCBEVmBDXY=
 			</data>
 		</dict>
 		<key>Headers/MHGInterstitialAd.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			z7alUz17DYXPPCWOsu+2C+mBsCBpf2NireD/6hx66es=
+			RT+zzol+Np2nLlMyq1g66J/Lby5UO67Q9KiLcZldNus=
 			</data>
 		</dict>
 		<key>Headers/MHGNativeAd.h</key>
@@ -435,7 +461,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			d+nlaRlRiCG7GpymlCAEbc3LpM93Q9ZEfhxpVAjZLwI=
+			fzXRlUKm4+gzRk/uqj50oSuiFbcGZiSIkpXJ4VoSQQY=
 			</data>
 		</dict>
 		<key>Headers/MHGNativeAdCouponModel.h</key>
@@ -449,14 +475,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			iY9+UkIXoZRgnyKcZOgMQfYky8dOz5Xy4ie5hdbzKKY=
+			SISs4GPseZOBl9UZNLSJFRKeTzZUJGpYmuBr6HJI4nI=
 			</data>
 		</dict>
 		<key>Headers/MHGNativeAdView.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jG0fsJIi1jEC0jKzG8fenV6Gg5+cPyZJ//4SbgcGGWA=
+			XG5GYpUItQFoEMq1ZQ8r5fvsSCAvJYDEkiKTeWHEG2s=
 			</data>
 		</dict>
 		<key>Headers/MHGNativePrepareInfo.h</key>
@@ -470,14 +496,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JwkspYMElR8nGMFpNRoxisxtxyXYraGguFF6NE+XOBc=
+			icz/VjVHCVAw/xkzO618UyV4uJ2dj3TyUmwYi9v77ow=
 			</data>
 		</dict>
-		<key>Headers/MHGSplashAd.h</key>
+		<key>Headers/MHMacro.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			MIJh1CfAMV1IkVOukFRHG0zg4YaBK3FGmyTpIwAj42s=
+			j5HyUwlrrmK8AUqha/yMkWr3p/812uhh3aW7C8Rgn2Q=
+			</data>
+		</dict>
+		<key>Headers/MHTypes.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			gGhEMr2vRrECJWP3JaX2/2IVOLP2qQQEifx38ogUz3Q=
 			</data>
 		</dict>
 		<key>MHGAdSDK.bundle/ad_close.png</key>
@@ -960,7 +993,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			rgsPht4+8AfZieR9sOa0v42Bdt0QbEa0gS/qQyzr7wA=
+			IFgCBkfscUaZyI/79qOipni0sVbTFEPyWWlF0hMJa8M=
 			</data>
 		</dict>
 		<key>Modules/MHGAdSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -995,7 +1028,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			jfYLjMM215ioZ9E6k3EERgTdHzyqB0GK7nDi5n0MG5c=
+			7t/Q3crlLpbjx5EqPQ+oPCjyWU1XsoBgrvn2hAzlyN0=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

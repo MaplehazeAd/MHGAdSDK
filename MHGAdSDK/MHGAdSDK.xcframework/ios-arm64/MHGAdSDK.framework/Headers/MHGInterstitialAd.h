@@ -7,6 +7,7 @@
 
 #import <Foundation/Foundation.h>
 #import <UIKit/UIKit.h>
+#import <MHGAdSDK/MHTypes.h>
 
 NS_ASSUME_NONNULL_BEGIN
 
@@ -62,7 +63,8 @@ NS_ASSUME_NONNULL_BEGIN
 - (void)sendWinNotification:(NSString *)ecpm;
 
 // send loss
-- (void)sendLossNotification:(NSString *)ecpm;
+- (void)sendLossNotification:(NSString *)ecpm
+                      reason:(MHBiddingLossReason)reason;
 
 @end
 

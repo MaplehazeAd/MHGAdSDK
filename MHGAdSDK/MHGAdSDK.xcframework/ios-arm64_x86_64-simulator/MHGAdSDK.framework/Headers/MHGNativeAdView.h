@@ -6,7 +6,7 @@
 //
 
 #import <UIKit/UIKit.h>
-#import "MHGNativePrepareInfo.h"
+#import <MHGAdSDK/MHGNativePrepareInfo.h>
 
 NS_ASSUME_NONNULL_BEGIN
 

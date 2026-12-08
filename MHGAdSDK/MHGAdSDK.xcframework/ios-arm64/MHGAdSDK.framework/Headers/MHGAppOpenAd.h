@@ -1,45 +1,46 @@
 //
-//  MHGSplashAd.h
+//  MHGAppOpenAd.h
 //  MHGAdSDK
 //
 //  Created by Abenx on 2021/12/6.
 //
 
 #import <UIKit/UIKit.h>
-#import "MHAdExtraInfo.h"
+#import <MHGAdSDK/MHAdExtraInfo.h>
+#import <MHGAdSDK/MHTypes.h>
 
-@class MHGSplashAd;
+@class MHGAppOpenAd;
 
 /// Splash ad delegate
-@protocol MHGSplashAdDelegete <NSObject>
+@protocol MHGAppOpenAdDelegete <NSObject>
 
 /// Splash ad did load
-- (void)splashAdDidLoad:(MHGSplashAd * _Nullable)splashAd
+- (void)AppOpenAdDidLoad:(MHGAppOpenAd * _Nullable)AppOpenAd
             placementID:(NSString *_Nullable)placementID;
 
 /// Splash ad load failed
-- (void)splashAdLoadFailed:(MHGSplashAd * _Nullable)splashAd
+- (void)AppOpenAdLoadFailed:(MHGAppOpenAd * _Nullable)AppOpenAd
                  errorCode:(NSInteger)errorCode
               errorMessage:(NSString *_Nullable)errorMessage;
 
 /// Splash ad did appear
-- (void)splashAdDidAppear:(MHGSplashAd * _Nullable)splashAd
+- (void)AppOpenAdDidAppear:(MHGAppOpenAd * _Nullable)AppOpenAd
               placementID:(NSString * _Nullable)placementID;
 
 /// Splash ad did clicked
-- (void)splashAdDidClicked:(MHGSplashAd * _Nullable)splashAd
+- (void)AppOpenAdDidClicked:(MHGAppOpenAd * _Nullable)AppOpenAd
                placementID:(NSString * _Nullable)placementID;
 
 /// Splash ad did disappear
-- (void)splashAdDidDisappear:(MHGSplashAd * _Nullable)splashAd
+- (void)AppOpenAdDidDisappear:(MHGAppOpenAd * _Nullable)AppOpenAd
                       placementID:(NSString * _Nullable)placementID;
 
 /// 开屏广告进入全屏广告
-- (void)splashAdDidPresentFullScreen:(MHGSplashAd * _Nullable)splashAd
+- (void)AppOpenAdDidPresentFullScreen:(MHGAppOpenAd * _Nullable)AppOpenAd
                          placementID:(NSString *_Nullable)placementID;
 
 /// 开屏广告离开全屏广告
-- (void)splashAdDidDismissFullScreen:(MHGSplashAd * _Nullable)splashAd
+- (void)AppOpenAdDidDismissFullScreen:(MHGAppOpenAd * _Nullable)AppOpenAd
                          placementID:(NSString *_Nullable)placementID;
 
 
@@ -50,9 +51,9 @@ NS_ASSUME_NONNULL_BEGIN
 
 
 
-@interface MHGSplashAd : NSObject
+@interface MHGAppOpenAd : NSObject
 
-@property (nonatomic, weak) id<MHGSplashAdDelegete> delegate;
+@property (nonatomic, weak) id<MHGAppOpenAdDelegete> delegate;
 
 
 - (instancetype)initWithPlacementID:(NSString * _Nonnull)placementID;
@@ -76,7 +77,8 @@ NS_ASSUME_NONNULL_BEGIN
 - (void)sendWinNotification:(NSString *)ecpm;
 
 // send loss
-- (void)sendLossNotification:(NSString *)ecpm;
+- (void)sendLossNotification:(NSString *)ecpm
+                      reason:(MHBiddingLossReason)reason;
 
 - (MHAdExtraInfo *)getExtraInfo;
 
